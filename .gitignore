@@ -1,0 +1,5 @@
+# Compiled executables and object files
+test_c
+test_cpp
+*.o
+*.out
